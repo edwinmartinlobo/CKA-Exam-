@@ -1,0 +1,3 @@
+# Solutions are tracked separately by hand — keep folders, ignore contents.
+manifests/**/L[0-9][0-9]-*/solution/*
+!manifests/**/L[0-9][0-9]-*/solution/.gitkeep
